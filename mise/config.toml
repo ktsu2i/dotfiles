@@ -16,6 +16,7 @@ ripgrep = "15.2.0"
 task = "3.54.0"
 tinygo = "0.44.0"
 "github:k1low/mo" = "1.8.0"
+hk = { version = "latest", workflow = "release.yml" }
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
