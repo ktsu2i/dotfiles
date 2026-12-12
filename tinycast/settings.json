@@ -145,8 +145,8 @@
     "cycle": "sizes",
     "wrapDisplays": true,
     "keepProportions": true,
-    "layoutsShowInLauncher": true,
-    "roomsShowInLauncher": true,
+    "layoutsShowInLauncher": false,
+    "roomsShowInLauncher": false,
     "shortcuts": {
       "left-half": "ctrl+option+left",
       "right-half": "ctrl+option+right",
@@ -192,7 +192,38 @@
     "customSizes": [],
     "layouts": [],
     "rooms": [],
-    "commands": {}
+    "commands": {
+      "create-window-layout": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "capture-window-layout": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "switch-room": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "create-room": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "switch-to-previous-room": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "tidy-current-room": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      }
+    }
   },
   "clipboard": {
     "enabled": true,
