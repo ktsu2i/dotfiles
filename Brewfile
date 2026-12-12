@@ -9,6 +9,5 @@ brew "nss"
 
 cask "codex"
 cask "ghostty"
-cask "raycast"
 cask "tinycast"
 cask "zed"
