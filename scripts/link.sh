@@ -33,4 +33,5 @@ link gh/config.yml              .config/gh/config.yml
 link hunk/config.toml           .config/hunk/config.toml
 link zed/settings.json          .config/zed/settings.json
 link ccstatusline/settings.json .config/ccstatusline/settings.json
+link tinycast/settings.json     .config/tinycast/settings.json
 link claude/settings.json       .claude/settings.json
