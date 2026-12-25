@@ -118,3 +118,6 @@ eval "$(mise activate zsh)"
 [ -f "$HOME/.ghcup/env" ] && . "$HOME/.ghcup/env"
 
 export PATH="$HOME/.local/bin:$PATH"
+
+# kube
+export KUBECONFIG=~/.kube/homelab.yaml
