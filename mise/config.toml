@@ -17,6 +17,7 @@ task = "3.54.0"
 tinygo = "0.44.0"
 "github:k1low/mo" = "1.8.0"
 hk = { version = "latest", workflow = "release.yml" }
+flux2 = "2.10.2"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
